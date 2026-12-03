@@ -11,12 +11,13 @@ Jusung Seo가 하나씩 만들어 가는 개인 프로젝트 모음입니다. �
 | [Python](Python) | Python 앱·자동화·데이터 분석 | 1 |
 | [Java](Java) | Java 애플리케이션 | 0 |
 | [SQL](SQL) | 쿼리, 분석용 SQL | 0 |
-| [Database](Database) | DB 설계, 모델링, 운영 | 0 |
+| [Database](Database) | DB 설계, 모델링, 운영 | 1 (진행 중) |
 
 ## 전체 프로젝트 목록
 
 | 분류 | 프로젝트 | 설명 | 기술 | 완료일 |
 | --- | --- | --- | --- | --- |
+| Database | [MES-Factory-DB](Database/MES-Factory-DB) | 가상 공장 MES 데이터베이스 설계, 분석 쿼리, 성능 튜닝 | PostgreSQL, Python | 진행 중 (목표 12/30) |
 | Python | [PopTrans](Python/PopTrans) | 드래그한 글을 단축키 한 번으로 마우스 옆 팝업에 번역해 주는 macOS 앱 | Python, tkinter, pynput | 2026-12-02 |
 
 ## 규칙
